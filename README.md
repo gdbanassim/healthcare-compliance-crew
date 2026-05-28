@@ -1,2 +1,0 @@
-# healthcare-compliance-crew
-
